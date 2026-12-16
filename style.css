@@ -221,14 +221,6 @@ h2 {
 	grid-row: 1;
 }
 
-.about-photo {
-	display: block;
-    width: 240px;
-    max-width: 100%;
-    height: auto;
-    margin: 30px auto 0;
-    object-fit: contain;
-}
 
 .about-journey {
 	grid-column: 3;
