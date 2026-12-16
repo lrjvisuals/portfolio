@@ -220,11 +220,14 @@ h2 {
 	grid-column: 1;
 	grid-row: 1;
 }
- /* asked AI how to align photo w text */
+
 .about-photo {
-	width: 400px;
-  	height: 400px;
-  	object-fit: cover;
+	display: block;
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    margin: 25px auto 0;
+    object-fit: contain;
 }
 
 .about-journey {
