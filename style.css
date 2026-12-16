@@ -222,10 +222,9 @@ h2 {
 }
  /* asked AI how to align photo w text */
 .about-photo {
-	display: flex;
-	gap: 12px;
-	width: 500px;
-	height: auto;
+	width: 400px;
+  	height: 400px;
+  	object-fit: cover;
 }
 
 .about-journey {
