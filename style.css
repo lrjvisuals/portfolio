@@ -223,15 +223,9 @@ h2 {
  /* asked AI how to align photo w text */
 .about-photo {
 	display: flex;
-	align-items: centert;
-	flex-direction: column;
 	gap: 12px;
-	margin-top: 0;
-	grid-column: 2;
-	grid-row: 1 / span 2;
 	width: 500px;
 	height: auto;
-	object-fit: cover;
 }
 
 .about-journey {
