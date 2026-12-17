@@ -220,15 +220,57 @@ h2 {
 	grid-column: 1;
 	grid-row: 1;
 }
-
-.about-photo {
-	display: block;
-    width: auto;
+/* Resume thumbnail */
+.resume-image {
+    width: 240px;
     max-width: 100%;
-	height: auto;
-    max-height: 100%;
-    margin: 30px auto 0;
+    height: auto;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.resume-image:hover {
+    opacity: 0.8;
+}
+
+/* Background overlay */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Show popup when clicked */
+.lightbox:target {
+    display: flex;
+}
+
+/* Larger resume image */
+.lightbox img {
+    max-width: 90%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
     object-fit: contain;
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
 }
 
 .about-journey {
