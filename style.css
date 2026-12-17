@@ -162,13 +162,24 @@ h1 {
 }
 
 .news-gallery {
-	display: grid;
+	display: grid !important;
+    grid-template-columns: repeat(2, 180px) !important;
+    grid-auto-flow: row;
+    justify-content: center;
+    align-items: start;
+    column-gap: 40px;
+    row-gap: 20px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+	/*display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
     max-width: 700px;
     margin: 0 auto;
     justify-items: center;
-    align-items: center;
+    align-items: center; */
 	/*display: grid;
 	grid-template-columns: repeat(2, 1fr);
 	gap: 20px;
