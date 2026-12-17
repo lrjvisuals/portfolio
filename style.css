@@ -163,11 +163,11 @@ h1 {
 
 .news-gallery {
 	display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 25px;
-    width: fit-content;
-    max-width: 100%;
+    gap: 15px;
+    width: 100%;
     margin: 0 auto;
 	/*display: grid;
 	grid-template-columns: repeat(2, 1fr);
@@ -176,11 +176,10 @@ h1 {
 }
 
 .news-gallery img {
-	 height: 650px;
+	height: 650px;
     width: auto;
-    max-width: none;
-    object-fit: contain;
     display: block;
+    object-fit: contain;
 	/*object-fit: cover;
 	display: block;
 	max-width: 100%;
