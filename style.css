@@ -176,20 +176,7 @@ h1 {
 	height: auto;
 	max-height: 80vh;
 }
-.news-img {
-	width: 100%;
-    max-width: 700px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-	width: calc(50% - 5px);
-    height: auto;
-    display: block;
-    object-fit: contain;
-    flex-shrink: 0;
-}
+
 
 .second-img {
 	position: absolute;
