@@ -174,9 +174,9 @@ h1 {
 	max-width: 100%;
 	width: 80%;
 	height: auto;
-	max-height: 80vh;
+	max-height: 80vh; */
 	position: absolute;
-	left: 4%;
+	/*left: 4%;
 	bottom: 0;
 	width: 30%;
 	height: auto;
