@@ -167,7 +167,7 @@ h1 {
 	bottom: 0;
 	width: 30%;
 	height: auto;
-	max-height: 90%;
+	max-height: 100%;
 	object-fit: cover;
 	object-position: center;
 }
