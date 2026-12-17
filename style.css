@@ -167,6 +167,15 @@ h1 {
 	gap: 20px;
 	width: 100%;
 }
+
+.news-gallery img {
+	object-fit: cover;
+	display: block;
+	max-width: 100%;
+	width: 80%;
+	height: auto;
+	max-height: 80vh;
+}
 .news-img {
 	width: 100%;
     max-width: 700px;
