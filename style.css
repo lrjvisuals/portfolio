@@ -163,12 +163,13 @@ h1 {
 
 .news-gallery {
 	display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 15px;
-    width: 100%;
+    gap: 25px;
+    width: fit-content;
+    max-width: 100%;
     margin: 0 auto;
+}
 	/*display: flex;
     justify-content: center;
     align-items: center;
@@ -186,7 +187,6 @@ h1 {
     justify-items: center;
     align-items: start;
     box-sizing: border-box;*/
-}
 	/*display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
@@ -201,10 +201,12 @@ h1 {
 }
 
 .news-gallery img {
-	 height: 650px;
+	height: 650px;
     width: auto;
-    display: block;
+    max-width: none;
     object-fit: contain;
+    display: block;
+}
 	/*height: 650px;
     width: auto;
     display: block;
@@ -228,7 +230,6 @@ h1 {
 	height: auto;
 	max-height: 90%;
 	object-fit: cover; */
-}
 
 
 .second-img {
