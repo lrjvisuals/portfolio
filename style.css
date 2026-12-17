@@ -162,10 +162,14 @@ h1 {
 }
 
 .news-img {
-	display: grid;
-	grid-template-columns: repeat(2, 1fr);
-	gap: 20px;
-	width: 100%;
+	position: absolute;
+	left: 4%;
+	bottom: 0;
+	width: 30%;
+	height: auto;
+	max-height: 90%;
+	object-fit: cover;
+	object-position: center;
 }
 
 .second-img {
