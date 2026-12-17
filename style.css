@@ -162,13 +162,10 @@ h1 {
 }
 
 .news-gallery {
-	display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    width: 100%;
-    margin: 0 auto;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 20px;
+	width: 100%;
 	/*display: grid;
 	grid-template-columns: repeat(2, 1fr);
 	gap: 20px;
