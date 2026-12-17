@@ -194,9 +194,8 @@ h1 {
 }
 
 .news-gallery img {
-	width: 100%;
-    max-width: 200px;
-    height: auto;
+	 height: 650px;
+    width: auto;
     display: block;
     object-fit: contain;
 	/*height: 650px;
