@@ -173,7 +173,8 @@ h1 {
 .news-img {
 	width: 48%;
     height: auto;
-    object-fit: contain;
+	object-fit: cover;
+	object-position: center;
 }
 
 .second-img {
