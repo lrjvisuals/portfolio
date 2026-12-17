@@ -163,13 +163,11 @@ h1 {
 
 .news-img {
 	position: absolute;
-	left: 4%;
 	bottom: 0;
 	width: 30%;
-	height: auto;
+	height: 500px;
 	max-height: 100%;
-	object-fit: cover;
-	object-position: center;
+	object-fit: contain;
 }
 
 .second-img {
