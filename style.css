@@ -162,19 +162,20 @@ h1 {
 }
 
 .news-gallery {
-	display: flex;
+	width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
     justify-content: center;
     align-items: center;
-    gap: 20px;
-    width: 100%;
-    max-width: 1000px;
-    margin: auto;
+    gap: 10px;
 }
-.news-img {
-	width: 48%;
+.news-img img {
+	width: calc(50% - 5px);
     height: auto;
-	object-fit: cover;
-	object-position: center;
+    display: block;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 .second-img {
