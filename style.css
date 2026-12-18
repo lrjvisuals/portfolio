@@ -495,11 +495,12 @@ h2 {
 }
 
 .project-gallery img {
-	width: 240px;
-    max-width: 100%;
-    height: auto;
-    display: block;
-    cursor: pointer;
+	object-fit: cover;
+	display: block;
+	max-width: 100%;
+	width: 80%;
+	height: auto;
+	max-height: 80vh;
 	/*object-fit: cover;
 	display: block;
 	max-width: 100%;
