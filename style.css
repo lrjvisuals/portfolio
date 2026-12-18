@@ -489,17 +489,29 @@ h2 {
 /*asked ai how to make images consistent*/
 .project-gallery {
 	display: grid;
+    grid-template-columns: repeat(2, 300px);
+    justify-content: center;
+    align-items: start;
+    column-gap: 85px;
+    row-gap: 20px;
+    width: 100%;
+	/*display: grid;
 	grid-template-columns: repeat(2, 1fr);
 	gap: 20px;
-	width: 100%;
+	width: 100%;*/
 }
 
 .project-gallery img {
-    width: 240px;
+	width: 300px;
+    height: auto;
+    max-width: none;
+    display: block;
+    cursor: pointer;
+   /* width: 240px;
     max-width: 100%;
     height: auto;
     display: block;
-    cursor: pointer;
+    cursor: pointer;*/
 	/*object-fit: cover;
 	display: block;
 	max-width: 100%;
