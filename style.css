@@ -493,7 +493,12 @@ h2 {
 	gap: 20px;
 	width: 100%;
 }
-
+.project-gallery a {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 300px;
+}
 .project-gallery img {
 	object-fit: cover;
 	display: block;
