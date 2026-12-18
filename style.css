@@ -495,12 +495,17 @@ h2 {
 }
 
 .project-gallery img {
-	object-fit: cover;
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    cursor: pointer;
+	/*object-fit: cover;
 	display: block;
 	max-width: 100%;
 	width: 80%;
 	height: auto;
-	max-height: 80vh;
+	max-height: 80vh;*/
 }
 
 .story-project-gallery {
