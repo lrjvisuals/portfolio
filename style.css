@@ -227,7 +227,7 @@ h1 {
 	height: auto;
 	max-height: 90%;
 	object-fit: cover; */
-.resume-image img {
+.resume-image {
 	display: block;
     width: auto;
     max-width: 100%;
