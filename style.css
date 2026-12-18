@@ -323,6 +323,49 @@ h2 {
     cursor: pointer;
 }
 
+
+/* Enlarged image */
+.lightbox img {
+    max-width: 85%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Close button */
+.lightbox .close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+}
+
+/* Navigation arrows */
+.prev-arrow, .next-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.prev-arrow {
+    left: 20px;
+}
+
+.next-arrow {
+    right: 20px;
+}
+
+.prev-arrow:hover, .next-arrow:hover, .close:hover {
+    opacity: 0.6;
+}
+
 /* Background overlay */
 .lightbox {
     display: none;
