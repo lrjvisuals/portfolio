@@ -307,12 +307,6 @@ h2 {
 
 .project-image:hover {
     opacity: 0.8;
-}.project-image {
-    width: 240px;
-    max-width: 100%;
-    height: auto;
-    cursor: pointer;
-    transition: 0.3s;
 }
 
 .project-image:hover {
@@ -492,13 +486,9 @@ h2 {
 	grid-template-columns: repeat(2, 1fr);
 	gap: 20px;
 	width: 100%;
+	max-width: 90%;
 }
-.project-gallery a {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    width: 300px;
-}
+
 .project-gallery img {
 	object-fit: cover;
 	display: block;
