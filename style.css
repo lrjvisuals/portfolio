@@ -319,6 +319,16 @@ h2 {
     opacity: 0.8;
 }
 
+/* Clickable images */
+.project-gallery a {
+    display: block;
+    cursor: pointer;
+}
+
+.project-gallery img {
+    cursor: pointer;
+}
+
 /* Background overlay */
 .lightbox {
     display: none;
