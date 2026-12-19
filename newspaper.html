@@ -51,7 +51,22 @@
 			This was associated with the publication design class. I worked 7 week day shifts for the news section and one Saturday shift. I worked for 17 shifts total for the fall 2026 semester. Working alongside a design TA who gave me helpful tips and insights. Featuring cover and inside pages for news. Every shift I was designing up to three pages.
 		</p>
 	</div>
+<!--java script here-->
+<script>
+let savedScrollPosition = 0;
 
+function saveScrollPosition() {
+    savedScrollPosition = window.scrollY;
+}
+
+function closeLightbox(event) {
+    event.preventDefault();
+
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+
+    window.scrollTo(0, savedScrollPosition);
+}
+</script>
 
 <div class="project-gallery">
 	<a href="#page1-popup">
@@ -67,25 +82,33 @@
 	<img src="LJ_2A_10072026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="This is the Columbia Missourian inside news 2A page for Wednesday Oct. 7, 2026." class="project-image">
 	</a>
 </div>
+
 	<div id="page1-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_1A_10072026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="This is the Columbia Missourian Cover for the Wednesday Oct. 7, 2026 page.">
-	</div>
-	
+    <a href="#page4-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page2-popup" class="next-arrow">&#10095;</a>
+    <img src="LJ_2A_10072026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="Enlarged page 1">
+</div>
+
 	<div id="page2-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_1A_12162026_COLUMBIAMISSOURIAN.jpg" alt="This is the Columbia Missourian Cover for the Wednesday Dec. 16, 2026 page.">
-	</div>
-	
+    <a href="#page1-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page3-popup" class="next-arrow">&#10095;</a>
+    <img src="LJ_1A_12162026_COLUMBIAMISSOURIAN.jpg" alt="Enlarged page 2">
+</div>
+
 	<div id="page3-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_2A_09232026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="This is the Columbia Missourian inside news 2A page for  Wednesday Sept. 23, 2026 page.">
-	</div>
+    <a href="#page2-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page4-popup" class="next-arrow">&#10095;</a>
+    <img src="LJ_2A_09232026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="Enlarged page 3">
+</div>
 
 	<div id="page4-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_2A_10072026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="This is the Columbia Missourian inside news 2A page for Wednesday Oct. 7, 2026.">
-	</div>
+    <a href="#page3-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page1-popup" class="next-arrow">&#10095;</a>
+    <img src="LJ_2A_10072026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="Enlarged page 4">
 </div>
 	</a>
 </section>
@@ -117,28 +140,34 @@
 	<img src="LJ_5B_11112026_COLUMBIAMISSOURIAN.jpg" alt="This is the Columbia Missourian inside sports 5B page for Wednesday Nov. 11, 2026." class="project-image">
 	</a>
 </div>
-	<div id="page5-popup" class="lightbox">
+<div id="page5-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_1B_10252026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="This is the Columbia Missourian sports Cover for the Wednesday Oct. 25, 2026 page.">
-	</div>
+    <a href="#page8-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page6-popup" class="next-arrow">&#10095;</a>
+    <img src="LJ_1B_10252026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="Enlarged page 1">
+</div>
 
 	<div id="page6-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_1B_11182026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="This is the Columbia Missourian sports Cover for the Wednesday Nov. 18, 2026 page.">
-	</div>
+    <a href="#page5-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page7-popup" class="next-arrow">&#10095;</a>
+    <img src="LJ_1B_11182026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="Enlarged page 2">
+</div>
 
 	<div id="page7-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_1B_12022026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="This is the Columbia Missourian Cover for the Wednesday Dec. 2, 2026 page.">
-	</div>
+    <a href="#page6-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page8-popup" class="next-arrow">&#10095;</a>
+    <img src=LJ_1B_12022026_COLUMBIAMISSOURIAN_page-0001.jpg" alt="Enlarged page 3">
+</div>
 
 	<div id="page8-popup" class="lightbox">
     <a href="#" class="close">&times;</a>
-	<img src="LJ_5B_11112026_COLUMBIAMISSOURIAN.jpg" alt="This is the Columbia Missourian inside sports 5B page for Wednesday Nov. 11, 2026.">
-	</div>
-
-	</div>
-</a>
+    <a href="#page7-popup" class="prev-arrow">&#10094;</a>
+    <a href="#page5-popup" class="next-arrow">&#10095;</a>
+    <img src="LJ_5B_11112026_COLUMBIAMISSOURIAN.jpg" alt="Enlarged page 4">
+</div>
+	</a>
 </section>
 
 <!---THIRD PROJECT-->
